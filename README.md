@@ -86,5 +86,7 @@ The Power BI dashboard includes:
 
 The goal of this project is to transform sales data into meaningful business insights, identify patterns in sales performance and profitability, and support data-driven decision-making.
 
+## Dashboard Preview
+![Bike Store Sales Dashboard](./BikeStoreAnalysis.png)
 
 
