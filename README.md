@@ -76,11 +76,11 @@ The Power BI dashboard includes:
 
 ● Business reporting
 
-7. Project Files
+## 7. Project Files
 
-● Power BI Report – BikeStoreAnalysis.pbix
+● [Power BI Report – BikeStoreAnalysis.pbix](./BikeStoreAnalysis.pbix)  
 
-● Dashboard PDF – BikeStoreAnalysis.pdf
+● [Dashboard PDF – BikeStoreAnalysis.pdf](./BikeStoreAnalysis.pdf)
 
 8. Project Goal
 
